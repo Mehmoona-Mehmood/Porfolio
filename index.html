@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    /*Website background*/
+    <canvas id="bg-canvas" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; pointer-events:none;"></canvas>
+    <header>
+        <a href="#home" class="logo nav-link">
+    <img src="logo.png" alt="Mehmoona Logo">
+</a>
+
+        <nav>
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </header>
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="page-section active-section">
+        <div class="home">
+            <div class="home-img">
+    <img src="me.png" alt="Mehmoona" class="main-img">
+
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Flutter" class="float-pic pic1">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="float-pic pic2">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="float-pic pic3">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="TensorFlow" class="float-pic pic4">
+</div>
+            <div class="home-content">
+                <h1>Hi, It's <span>Mehmoona</span></h1>
+                <h3 class="typing-text">I'm a <span id="typed-text"></span><span class="cursor">|</span></h3>
+                <p>I'm a final-year software engineering student and passionate developer with a strong focus on mobile app development, web development, and artificial intelligence. I love building innovative solutions, ranging from cross-platform mobile applications to AI-powered tools, and turning complex ideas into clean, user-friendly digital experiences</p>
+                <div class="social-icons">
+                    <a href="www.linkedin.com/in/mehmoona-mehmood-949910438"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/Mehmoona-Mehmood"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/by_mona_scapes?stkn=MXdmdDEyYXMybHdweg%3D%3D&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="#contact" class="btn nav-link">Hire me</a>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- ===== SKILLS ===== -->
+<section id="skills" class="page-section">
+    <h1 class="page-title">My <span>Skills</span></h1>
+    <div class="cards-grid">
+
+        <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Frontend Developement</h3>
+            <div class="skill-tags">
+                <span>Building responsive, interactive, and user-friendly
+                     web interfaces with clean code and seamless design
+                      implementation by using HTML, CSS, JavaScript.</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Mobile App Developement</h3>
+            <div class="skill-tags">
+                <span>Developing high-performance, cross-platform 
+                    mobile applications integrated with real-time 
+                    databases, authentication, and cloud 
+                    storageby using JavaScript, React Native, Expo, Firebase.</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>AI / Machine Learning</h3>
+            <div class="skill-tags">
+                <span>Designing predictive machine learning models,
+                     data preprocessing pipelines, and intelligent 
+                     AI-driven applications by using Python, 
+                     Scikit-Learn, Pandas, NumPy, TensorFlow,
+                      LangChain, ChromaDB, Streamlit.</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-pen-ruler"></i>
+            <h3>UI / UX Design</h3>
+            <div class="skill-tags">
+                <span>Designing clean, easy-to-use interfaces
+                     and user-friendly mobile and web layouts
+                      by using Figma, Wireframing, Prototyping.</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="page-section">
+        <h1 class="page-title">My <span>Education</span></h1>
+        <div class="cards-grid">
+            <div class="card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>BS Software Engineering</h3>
+                <p>2023 - 2027 · Riphah International University</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-school"></i>
+                <h3>Intermediate</h3>
+                <p>2021 - 2023 · Punjab College</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-book"></i>
+                <h3>Matriculation</h3>
+                <p>2019 - 2021 · United School</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="page-section">
+        <h1 class="page-title">My <span>Experience</span></h1>
+        <div class="cards-grid">
+            <div class="card">
+                <i class="fa-solid fa-briefcase"></i>
+                <h3>Frontend Developer</h3>
+                <p>Sep 2026 - Present · Structures Limited</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Mobile App Developer</h3>
+                <p>Sep 2026 - Present · Internee.pk</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>AI/Machine Learning Engineer</h3>
+                <p>Feb 2026 - May 2026 · Ezitech Institute</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+<section id="projects" class="page-section">
+    <h1 class="page-title">My <span>Projects</span></h1>
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-info">
+                <h3>Student Portal Application</h3>
+                <p>Developed a mobile app for student course enrollment and academic planning.
+                <p>*Auto-Timetable: Generates class schedules based on enrolled courses.</p>  
+                <p>* CV Builder: Enables students to generate professional CVs in-app.</p>
+                <p>* Backend: Integrated Firebase for real-time data management.</p>
+</p>
+                <div class="tech-tags">
+                    <span>React Native</span>
+                    <span>Firebase</span>
+                </div>
+                <div class="project-links">
+                
+                    <a href="#" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-info">
+                <h3>AI Powered Cold Email Generator</h3>
+                <p>*Built a Streamlit AI tool using LangChain and ChromaDB to match candidate portfolios with job descriptions and generate personalized outreach emails</p>
+                <p>*Applied Python, NLP, and Prompt Engineering for real-time context retrieval and automated email creation.</p>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>ChromaDB</span>
+                    <span>Prompt Engineering</span>
+                </div>
+                <div class="project-links">
+                    
+                    <a href="#" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-info">
+                <h3>ECG Monitoring System (DLD Project)</h3>
+                <p>Built a complete hardware-software prototype of an ECG machine using an Arduino microcontroller, sensors, and digital logic components. Programmed the system to capture, filter, and process real-time bio-signals, combining custom embedded code with hardware circuitry to accurately display heart rate activity.</p>
+                <div class="tech-tags">
+                    <span>Aurdino</span>
+                    <span>Sensor</span>
+                </div>
+                <div class="project-links">
+                  
+                    <a href="#" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="page-section">
+        <h1 class="page-title">Contact <span>Me</span></h1>
+        <form class="contact-form" onsubmit="event.preventDefault();">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
